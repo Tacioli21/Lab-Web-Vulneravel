@@ -14,6 +14,13 @@
 
 ## 🚀 Como rodar
 
+### Jeito mais fácil (Windows)
+Dê **dois cliques** em `ABRIR-LAB.bat`. Ele liga o site e abre o navegador sozinho em http://127.0.0.1:3000.
+Para a versão corrigida, use `ABRIR-LAB-SEGURO.bat` (porta 3001).
+**Deixe a janela preta aberta** enquanto estuda: fechar a janela desliga o site.
+
+### Pelo terminal
+
 Só é preciso o [Node.js](https://nodejs.org) 22.13 ou mais novo. Não há `npm install`: o projeto não tem dependências e usa o SQLite que já vem no Node.
 
 ```bash
@@ -24,6 +31,15 @@ npm test           # confere que cada ataque funciona no vulnerável e falha no 
 
 O banco fica na memória: **reiniciar o servidor apaga tudo** e começa do zero.
 Conta de estudante: `aluno` / `aluno123`.
+
+### Não consigo acessar?
+| Sintoma | Causa e solução |
+|---|---|
+| "Não é possível acessar esse site" / `ERR_CONNECTION_REFUSED` | O servidor não está ligado. Abra o `ABRIR-LAB.bat` e mantenha a janela aberta. |
+| A janela abre e fecha na hora | Falta o Node.js 22.13 ou mais novo. Instale em https://nodejs.org e tente de novo. |
+| `EADDRINUSE` na janela | O lab já está aberto em outra janela. Use essa ou feche-a antes. |
+| Abri pelo celular ou outro PC | Não funciona, de propósito: o lab só aceita conexões do próprio computador. |
+| Abri o link do GitHub | O GitHub só guarda o código. O site roda no seu PC: baixe o projeto (Code → Download ZIP) e use o `.bat`. |
 
 ## 🎯 Desafios
 
