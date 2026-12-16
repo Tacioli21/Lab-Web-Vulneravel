@@ -1,0 +1,3 @@
+# Configuração interna: este arquivo NUNCA deveria ser baixável.
+DB_SENHA=nao_e_real
+FLAG{path_traversal_ok}

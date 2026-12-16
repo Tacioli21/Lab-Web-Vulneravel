@@ -1,0 +1,15 @@
+{
+  "name": "lab-web-vulneravel",
+  "version": "1.0.0",
+  "description": "Laboratório web propositalmente vulnerável para estudar segurança (OWASP Top 10). Só para uso local.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.mjs",
+    "seguro": "node server.mjs --seguro",
+    "atacante": "node ferramentas/atacante.mjs",
+    "test": "node --test testes/"
+  },
+  "license": "MIT"
+}
